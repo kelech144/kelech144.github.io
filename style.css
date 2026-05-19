@@ -9,6 +9,11 @@ body{
     background-color: #0a0a0a;
     font-family: "Playwrite US Modern", cursive;
 }
+html,
+body{
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
 .reveal{
   opacity:0;
   transform:translateY(10px);
