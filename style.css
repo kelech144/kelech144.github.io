@@ -352,7 +352,7 @@ span{
 }
 @media (max-width:900px) {
     header{
-        top: 1%;
+        top: 3%;
     }
     header nav{
         position: absolute;
