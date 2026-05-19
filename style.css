@@ -351,6 +351,9 @@ span{
     color: #fff;
 }
 @media (max-width:900px) {
+    header{
+        top: 1%;
+    }
     header nav{
         position: absolute;
         top: 110%;
